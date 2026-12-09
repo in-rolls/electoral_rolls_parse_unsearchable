@@ -53,10 +53,16 @@ We tried both [polyglot](https://pypi.org/project/polyglot/) and [indic_trans](h
 
 Madhu Sanjeevi and Gaurav Sood
 
+<!-- adjacent:start -->
+
 ## 🔗 Adjacent Repositories
 
 - [in-rolls/electoral_rolls_parse_searchable](https://github.com/in-rolls/electoral_rolls_parse_searchable) — Parse Searchable Electoral Rolls
-- [in-rolls/electoral_rolls_ocr_google_vision](https://github.com/in-rolls/electoral_rolls_ocr_google_vision) — Using Google Vision API to Get Text From (Unreadable) Electoral Rolls
+- [in-rolls/electoral_rolls_ocr_google_vision](https://github.com/in-rolls/electoral_rolls_ocr_google_vision) — Using Google Vision API to Get Text From \(Unreadable\) Electoral Rolls
 - [in-rolls/electoral_rolls](https://github.com/in-rolls/electoral_rolls) — PDFs of Indian Electoral Rolls
-- [in-rolls/electoral_rolls_assam_2026](https://github.com/in-rolls/electoral_rolls_assam_2026)
 - [in-rolls/electoral_rolls_up_2023](https://github.com/in-rolls/electoral_rolls_up_2023) — Uttar Pradesh Electoral Rolls 2023
+- [in-rolls/electoral_rolls_elector_count](https://github.com/in-rolls/electoral_rolls_elector_count) — Estimate the total number of electors in a state by counting the number of pages in all the electoral rolls
+
+_Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
+
+<!-- adjacent:end -->
